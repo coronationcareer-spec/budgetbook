@@ -1,2 +1,7 @@
-# budgetbook
-Simple monthly household budget tracked as a CSV file, with documented columns and a release history.
+# BudgetBook
+
+A simple monthly household budget tracked as a CSV file.
+
+## Files
+- `budget.csv` - monthly budget categories
+- `CHANGELOG.md` - release history
